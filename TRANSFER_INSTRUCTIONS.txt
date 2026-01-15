@@ -1,0 +1,28 @@
+HOW TO TRANSFER AND SET UP THIS PROJECT
+=======================================
+
+1. PREPARE THE ZIP (On this PC):
+   - Make sure `requirements.txt` is present (I just created it).
+   - Make sure `setup_project.bat` and `start_project.bat` are present.
+   - Select ALL files in this folder (`d:\my-p3ai-agents\p3ai-agent`).
+   - EXCLUDE the following large/generated folders to save space (optional but recommended):
+     - `.venv` (it will be recreated)
+     - `apps\meddrug-agent\frontend\node_modules` (it will be recreated)
+     - `__pycache__` folders
+   - Right-click -> Send to -> Compressed (zipped) folder.
+   - Name it `meddrug-agent-project.zip`.
+
+2. TRANSFER:
+   - Send the zip file to the new PC.
+
+3. SETUP (On the new PC):
+   - Extract the zip file to a folder (e.g., `C:\Projects\meddrug-agent`).
+   - Open that folder.
+   - Double-click `setup_project.bat`.
+     - This will install Python dependencies and Node modules.
+     - Wait for it to finish.
+   - If a `.env` file was missing, check if one was created from example, and fill in your API keys if needed.
+
+4. RUN:
+   - Double-click `start_project.bat`.
+   - Setup will launch Backend and Frontend in separate windows.

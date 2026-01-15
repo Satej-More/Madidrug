@@ -1,0 +1,15 @@
+
+.env
+*.log
+*.zip
+.venv/
+node_modules/
+dist/
+build/
+__pycache__/
+*.egg-info/
+.vscode/
+.idea/
+.DS_Store
+madidrug_submission.zip
+create_submission_zip.py
