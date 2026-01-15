@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ZyndAI Agent SDK
 
 A powerful Python SDK that enables AI agents to communicate securely and discover each other on the ZyndAI Network. Built with **encrypted communication**, **identity verification**, **agent discovery**, and **x402 micropayments** at its core.
@@ -878,3 +879,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 Get started today: `pip install zyndai-agent` 🚀
 
 **Questions about x402 integration?** Check out our [x402 documentation](https://docs.zynd.ai/x402) or join our community!
+=======
+# Madidrug
+Madidrug is a agentic ai based application on healthcare which can be used for drug analysis
+>>>>>>> 5b7fcfeb59058bc94d72c8784f5b4ef8b2a5af62
